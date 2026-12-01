@@ -10,19 +10,17 @@
 <img src="https://img.shields.io/github/followers/carollustirtaagni-collab?style=for-the-badge&logo=github&color=1A7F37&labelColor=0D1117" alt="Followers" />
 <img src="https://img.shields.io/github/stars/carollustirtaagni-collab?style=for-the-badge&logo=github&color=F5C518&labelColor=0D1117" alt="Stars" />
 
-<br/>
-
-```
-            ★
-           /o\          ❄  Merry Christmas  ❄
-          /o.o\
-         /.o.o.\        LED  : ON
-        /o.o.o.o\       PID  : stabil
-       /.o.o.o.o.\      Kopi : terisi
-            ||
-```
-
 </div>
+
+```
+                 *
+                /o\            *  Merry Christmas  *
+               /o.o\
+              /.o.o.\          LED  : ON
+             /o.o.o.o\         PID  : stabil
+            /.o.o.o.o.\        Kopi : terisi
+                 ||
+```
 
 ---
 
