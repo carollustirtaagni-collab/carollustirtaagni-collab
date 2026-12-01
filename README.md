@@ -62,6 +62,7 @@ struct Mahasiswa {
 | Proyek | Deskripsi | Teknologi |
 |---|---|---|
 | [**proyek-kipas-edge-ai**](https://github.com/carollustirtaagni-collab/proyek-kipas-edge-ai) | Deteksi dini degradasi kipas DC 12 V (bilah tak seimbang, aliran udara terhambat) hanya dari riak arus catu, diklasifikasikan *real-time* oleh model int8 di mikrokontroler | ESP32-S3 · INA226 · Python |
+| [**RECELL-AI**](https://github.com/nothinx/RECELL-AI) 👥 | Proyek tim KIWIE 2026: mesin grading baterai bekas (*second-life*) multimodal, gabungan computer vision, pengukuran elektrokimia, dan estimasi SoH, lengkap dengan *battery passport* ber-QR. Bagian saya: modul computer vision (`carollus/`) | YOLOv8n-cls · XGBoost · STM32F411 · Jetson · PyQt5 |
 | [**refracto**](https://github.com/carollustirtaagni-collab/refracto) | Refraktometer digital untuk mengukur kadar gula (°Brix): diagram blok & flowchart | Sensor brix · LCD · Baterai 3.7 V |
 
 ### 🌐 IoT & Otomasi
